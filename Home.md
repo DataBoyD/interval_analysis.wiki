@@ -38,4 +38,4 @@ $$\textbf{X}^{(k+1)} ← \textbf{X}^{(k)}\cap \mathcal{N}(x, \textbf{X})$$
  $$det\{J(x, \bar{x})\}_{i,j} = det\{(\frac{\partial f_i}{\partial x_j})\} \neq 0, ∀x \in \textbf{X}$$
 
 Многомерный интервальный оператор Ньютона можно записать в виде
-$$\mathcal{N}(\textbf{X}, \bar{x}) = \bar{x} - (J(x, \bar{x}))^(-1)×f(\bar{x})$$
+$$\mathcal{N}(\textbf{X}, \bar{x}) = \bar{x} - (J(x, \bar{x}))^{-1}×f(\bar{x})$$
