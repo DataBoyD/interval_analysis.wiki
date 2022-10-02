@@ -31,4 +31,4 @@ $$\mathcal{N}(\textbf{X}, x) := x - \frac{f(x)}{f'(\textbf{X})}$$
 <br />
 <br />
 Будем уточнять интервал решения следующим образом
-    $$ \textbf{X} \cap \mathcal{N}(x, \textbf{X}) $$
+    $$\textbf{X} \cap \mathcal{N}(x, \textbf{X})$$
