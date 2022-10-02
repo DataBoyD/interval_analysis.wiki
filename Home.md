@@ -25,4 +25,4 @@ $$x^{⋆} \in x - \frac{f(x)}{f'(\textbf{X})},$$
 $\mathcal{N}: \mathbb{IR} \times \mathbb{R} → ℝ$
 $$\mathcal{N}(\textbf{X}, x) := x - \frac{f(x)}{f'(\textbf{X})}$$
 > #### Важное замечание
-> $$\forall x \in X: f(x) = 0 ⇒ x \in 𝒩(x, \textbf{X})$$
+> $$\forall x \in X: f(x) = 0 ⇒ x \in \mathcal{N}(x, \textbf{X})$$
