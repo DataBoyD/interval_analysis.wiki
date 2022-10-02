@@ -26,3 +26,9 @@ $\mathcal{N}: \mathbb{IR} \times \mathbb{R} → ℝ$
 $$\mathcal{N}(\textbf{X}, x) := x - \frac{f(x)}{f'(\textbf{X})}$$
 > #### Важное замечание
 > $$\forall x \in X: f(x) = 0 ⇒ x \in \mathcal{N}(x, \textbf{X})$$
+> *В силу монотонности по включению*
+
+<br />
+<br />
+Будем уточнять интервал решения следующим образом
+    $$ \textbf{X} \cap \mathcal{N}(x, \textbf{X}) $$
