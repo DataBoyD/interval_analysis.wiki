@@ -22,4 +22,4 @@ $$x^{⋆} \in x - \frac{f(x)}{f'(\textbf{X})},$$
 <br />
 <br />
 Введём понятие интервального оператора Ньютона
-$$\mathcal{N}(\textbf{X}, x): \mathcal{IR}$$
+$$\mathcal{N}(\textbf{X}, x): \mathbb{IR}$$
