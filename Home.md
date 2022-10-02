@@ -32,3 +32,6 @@ $$\mathcal{N}(\textbf{X}, x) := x - \frac{f(x)}{f'(\textbf{X})}$$
 <br />
 Будем уточнять интервал решения следующим образом
     $$\textbf{X} \cap \mathcal{N}(x, \textbf{X})$$
+
+Общий вид итерационного процесса:
+$$\textbf{X}^{(k+1)} ← \textbf{X}^{(k)}\cap \mathcal{N}(x, \textbf{X})$$
