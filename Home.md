@@ -35,4 +35,7 @@ $$\textbf{X}^{(k+1)} ← \textbf{X}^{(k)}\cap \mathcal{N}(x, \textbf{X})$$
 
 При переходе к многомерному случаю скалярные величины переходят в векторные,
 а производные - в **Якобиан**. Условие неравенства нулю производной заменяется невырожденностью **Якобиана**
- $$det\{J(x)\} = det\{(\frac{\partial f_i}{\partial x_j})\} \neq 0, ∀x \in \textbf{X}$$
+ $$det\{J(x, \Tilde{x})\}_{i,j} = det\{(\frac{\partial f_i}{\partial x_j})\} \neq 0, ∀x \in \textbf{X}$$
+
+Многомерный интервальный оператор Ньютона можно записать в виде
+$$\mathcal{N}(\textbf{X}, \Tilde{x}) = \Tilde{x} - (J(x, \Tilde{x}))^(-1)×f(\Tilde{x})$$
